@@ -1,0 +1,6 @@
+server {
+    listen 80;
+    root /usr/share/nginx/html;
+    add_header Access-Control-Allow-Origin "${SHELL_URL}" always;
+    add_header Cache-Control "no-cache" always;
+}

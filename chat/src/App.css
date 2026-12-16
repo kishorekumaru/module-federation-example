@@ -1,0 +1,68 @@
+.chat-demo {
+  font: 16px system-ui;
+  color: #192335;
+  max-width: 800px;
+  margin: 4vh auto;
+  background: white;
+  border: 1px solid #dde3e7;
+  border-radius: 20px;
+  padding: clamp(18px, 4vw, 40px);
+}
+.chat-demo h1 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 8px;
+}
+.chat-demo p {
+  color: #536074;
+  margin: 0 0 30px;
+}
+.chat-demo form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.chat-demo :is(input, textarea, button) {
+  font: inherit;
+  border-radius: 10px;
+  padding: 13px;
+  border: 1px solid #ccd3db;
+}
+.chat-demo :is(input, textarea) {
+  flex: 1;
+  min-width: 0;
+}
+.chat-demo button {
+  background: #192335;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.chat-demo button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.chat-demo article {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 16px;
+  border-radius: 14px;
+  margin: 14px 0;
+}
+.chat-demo article {
+  width: fit-content;
+  max-width: 75%;
+  background: #edf0f5;
+}
+.chat-demo article.mine {
+  margin-left: auto;
+  background: #cff2e5;
+}
+.chat-demo [role="log"] {
+  height: 32vh;
+  overflow: auto;
+  margin-bottom: 18px;
+}

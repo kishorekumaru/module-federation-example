@@ -1,0 +1,4 @@
+window.APP_CONFIG = {
+  CHAT_URL: "${CHAT_URL}",
+  NOTES_URL: "${NOTES_URL}"
+};

@@ -1,0 +1,71 @@
+.notes-demo {
+  font: 16px system-ui;
+  color: #192335;
+  max-width: 800px;
+  margin: 4vh auto;
+  background: white;
+  border: 1px solid #dde3e7;
+  border-radius: 20px;
+  padding: clamp(18px, 4vw, 40px);
+}
+.notes-demo h1 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 8px;
+}
+.notes-demo p {
+  color: #536074;
+  margin: 0 0 30px;
+}
+.notes-demo form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.notes-demo :is(input, textarea, button) {
+  font: inherit;
+  border-radius: 10px;
+  padding: 13px;
+  border: 1px solid #ccd3db;
+}
+.notes-demo :is(input, textarea) {
+  flex: 1;
+  min-width: 0;
+}
+.notes-demo button {
+  background: #192335;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.notes-demo button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.notes-demo article {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 16px;
+  border-radius: 14px;
+  margin: 14px 0;
+}
+.notes-demo article {
+  background: #ffe3ca;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 8px;
+}
+.notes-demo article button {
+  background: transparent;
+  color: inherit;
+  border: none;
+  padding: 2px;
+}
+.notes-demo textarea {
+  resize: vertical;
+  flex-basis: 100%;
+}

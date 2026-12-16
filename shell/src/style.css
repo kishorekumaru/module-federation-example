@@ -1,0 +1,139 @@
+.portal {
+  min-height: 100vh;
+  background: #f8f9fb;
+  color: #192335;
+  font: 16px system-ui;
+}
+.portal a {
+  text-decoration: none;
+  color: inherit;
+}
+.portal header,
+.brand,
+.portal nav,
+.portal nav a,
+.avatar,
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+.portal header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  padding: 0 6%;
+  height: 78px;
+  background: white;
+  border-bottom: 1px solid #e4e7eb;
+}
+.brand {
+  justify-self: start;
+  font-size: 25px;
+  font-weight: 750;
+  letter-spacing: -1px;
+}
+.avatar {
+  justify-self: end;
+  background: #e4e8fa;
+  color: #36457b;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  font: bold 14px system-ui;
+}
+.portal nav a {
+  padding: 11px 18px;
+  font-weight: 550;
+  font-size: 15px;
+  color: #596273;
+  border-radius: 10px;
+}
+.portal nav a:hover,
+.portal nav a[aria-current] {
+  background: #edf0f5;
+  color: #172033;
+}
+.portal main {
+  max-width: 940px;
+  margin: auto;
+  padding: clamp(40px, 10vh, 115px) 6%;
+}
+.launcher small {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #606c80;
+}
+.launcher h1 {
+  font-size: clamp(40px, 5vw, 58px);
+  letter-spacing: -0.055em;
+  margin: 6px 0 34px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+}
+.tile {
+  position: relative;
+  border-radius: 24px;
+  padding: 32px;
+  background: #cff2e5;
+  transition: transform 0.2s;
+}
+.tile.notes {
+  background: #ffe3ca;
+}
+.tile:hover {
+  transform: translateY(-5px);
+}
+.arrow {
+  position: absolute;
+  right: 24px;
+  top: 24px;
+  padding: 10px;
+  border-radius: 50%;
+  background: #ffffffab;
+}
+.tile img {
+  display: block;
+  width: 55%;
+  height: 165px;
+  margin: 12px auto 24px;
+}
+.tile h2 {
+  font-size: 32px;
+  letter-spacing: -1px;
+  margin: 0;
+}
+.tile p {
+  margin: 6px 0 26px;
+  color: #384553;
+}
+.tile code {
+  font-size: 13px;
+  opacity: 0.75;
+}
+@media (max-width: 700px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .portal header {
+    grid-template-columns: 1fr auto;
+    height: 112px;
+  }
+  .portal nav {
+    grid-row: 2;
+    grid-column: 1/-1;
+  }
+  .portal nav a {
+    padding: 9px;
+  }
+  .tile img {
+    height: 115px;
+  }
+  .tile {
+    padding: 24px;
+  }
+}
